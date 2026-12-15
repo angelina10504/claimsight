@@ -162,6 +162,14 @@ accuracy, payout or timing figure. The dataset is synthetic, its generator
 shares a price catalogue with the checks, and protocol tests use stand-in crews;
 they do not establish real-world insurance accuracy.
 
+## Evaluation Results
+
+We evaluated single-agent and multi-agent assessment
+architectures on held-out synthetic motor insurance claims,
+comparing decision quality, token usage and execution time.
+
+[View Final Evaluation Report](evaluation/FINAL_EVALUATION.md)
+
 ## Documentation
 
 - [Architecture and reading order](docs/ARCHITECTURE.md)
